@@ -1,2 +1,2 @@
 DEBUG = True
-LOG_LEVEL = "INFO"
+LOG_LEVEL = "IFO"
